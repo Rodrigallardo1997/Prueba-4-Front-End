@@ -1,0 +1,64 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap'); /*importamos la fuenta de google*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #666; 
+  font-family: 'Reenie Beanie', cursive;
+  padding: 20px;
+}
+
+.postit-important {
+  background-color: #EC7063; /* se le da color al dar tick al Importante */
+}
+
+.postit-normal {
+  background-color: #FFFFCC; 
+}
+
+.postit {
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+  position: relative;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.1s ease;
+}
+
+.postit .delete-btn {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #111; 
+  cursor: pointer;
+  opacity: 0.6;
+}
+
+.postit .delete-btn:hover {
+  opacity: 1;
+}
+
+.postit h3 {
+  font-size: 1.8rem;
+  margin: 0 0 10px 0;
+  color: #111;
+}
+
+.postit p {
+  font-size: 1.4rem;
+  flex-grow: 1;
+  color: #111;
+  word-wrap: break-word;
+}
